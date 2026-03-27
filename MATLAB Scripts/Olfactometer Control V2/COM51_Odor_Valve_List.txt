@@ -1,0 +1,24 @@
+Valve 1: limonene
+Valve 2: 3-methyl-2-buten-1-ol
+Valve 3: propyl butyrate
+Valve 4: ethyl valerate
+Valve 5: isopropylbenzene
+Valve 6: 5-methyl-2-hexanone
+Valve 7: 2-heptanone
+Valve 8: isoamyl acetate
+Valve 9: 10c-heptanol+0.5ppm-limonene
+Valve 10: 10c-heptanol+5ppm-limonene
+Valve 11: 10c-heptanol+100ppm-limonene
+Valve 12: 10c-1,7-octadiene
+Valve 13: 10c-nonane
+Valve 14: ethyl acetate
+Valve 15: propyl butyrate
+Valve 16: 10c
+Valve 17: Unknown Odor Q
+Valve 18: Unknown Odor R
+Valve 19: Unknown Odor S
+Valve 20: Unknown Odor T
+Valve 21: Unknown Odor U
+Valve 22: Unknown Odor V
+Valve 23: Unknown Odor W
+Valve 24: Unknown Odor X

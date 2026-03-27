@@ -1,0 +1,7 @@
+The PCB design files in this directory are licensed under the
+Vulintus Noncommercial Repository License 1.0.
+
+See the repository root LICENSE file.
+
+Commercial use is prohibited without prior written permission from
+Vulintus, Inc.
